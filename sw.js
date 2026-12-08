@@ -1,4 +1,4 @@
-const CACHE_NAME = "drive-portal-v1-1";
+const CACHE_NAME = "drive-portal-v1-2";
 const FILES = ["./", "./index.html", "./manifest.webmanifest",
   "./assets/drive-portal-192.png", "./assets/drive-portal-512.png",
   "./assets/apple-touch-icon.png", "./assets/etc-mileage.png",
